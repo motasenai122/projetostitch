@@ -1,0 +1,6 @@
+{
+  "name": "FreshMint - Clinical Purity Oral Care",
+  "description": "Premium oral care landing page featuring clinical biotechinology and organic botanicals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
